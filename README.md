@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a results-driven Engineering Manager with 10+ years of experience building and scaling high-performing engineering teams. I specialize in distributed systems, cloud-native architecture, and Go/Java-based microservices. I bridge the gap between technical execution and business strategy, turning complex problems into reliable, scalable solutions. Passionate about developer culture, mentorship, and continuous improvement. I believe great software starts with great teams — and great teams start with strong leadership.
+I'm a results-driven Engineering Manager with 16+ years of experience building and scaling high-performing engineering teams. I specialize in distributed systems, cloud-native architecture, and Go/Java-based microservices. I bridge the gap between technical execution and business strategy, turning complex problems into reliable, scalable solutions. Passionate about developer culture, mentorship, and continuous improvement. I believe great software starts with great teams — and great teams start with strong leadership.
 
 
 ## 🌐 Socials:
